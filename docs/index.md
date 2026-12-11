@@ -1,6 +1,6 @@
 ---
 layout: home
-title: AktionskartenGenerator
+title: About
 ---
 
 ![Screenshot](img/AktionskartenGenerator_Screenshot.png)
