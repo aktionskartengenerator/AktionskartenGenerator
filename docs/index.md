@@ -5,6 +5,8 @@ title: About
 
 ![Screenshot](img/AktionskartenGenerator_Screenshot.png)
 
+## Download installer for Linux / Windows [on GitHub](https://github.com/aktionskartengenerator/AktionskartenGenerator/releases/)
+
 [Deutsch](#deutsch) · [English](#english)
 
 ## Deutsch
