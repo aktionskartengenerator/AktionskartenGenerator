@@ -1,6 +1,6 @@
 # AktionskartenGenerator
 
-![Screenshot](img/AktionskartenGenerator_Screenshot.png)
+![Screenshot](docs/img/AktionskartenGenerator_Screenshot.png)
 
 [Deutsch](#deutsch) · [English](#english)
 
