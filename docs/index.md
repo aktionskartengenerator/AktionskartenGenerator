@@ -5,6 +5,8 @@ title: home
 
 # AktionskartenGenerator
 
+![Screenshot](img/AktionskartenGenerator_Screenshot.png)
+
 [Deutsch](#deutsch) · [English](#english)
 
 ## Deutsch
