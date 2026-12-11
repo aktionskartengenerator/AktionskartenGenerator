@@ -5,3 +5,23 @@ $text-color: #eaeaea;
 $link-color: #6cb6ff;
 
 @import "{{ site.theme }}";
+
+a { color: #6cb6ff; }
+a:visited { color: #a9c9ff; }
+a:hover { color: #ffffff; }
+
+.site-header { border-top-color: #6cb6ff; border-bottom-color: #333; }
+.site-title, .site-title:visited { color: #eaeaea; }
+.site-nav .menu-icon > svg { fill: #eaeaea; }
+.site-footer { border-top-color: #333; }
+.footer-col-wrapper, .post-meta { color: #a0a0a0; }
+
+blockquote { color: #b0b0b0; border-left-color: #555; }
+
+pre, code { background-color: #2a2a2a; border-color: #444; }
+.highlight, .highlighter-rouge .highlight { background: #2a2a2a; }
+
+table { color: #eaeaea; border-color: #444; }
+table tr:nth-child(even) { background-color: #262626; }
+table th { background-color: #333; border-color: #444; }
+table td { border-color: #444; }
