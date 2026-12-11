@@ -1,12 +1,7 @@
 ---
 ---
-@import "minima";
+$background-color: #1e1e1e;
+$text-color: #eaeaea;
+$link-color: #6cb6ff;
 
-body {
-  background-color: #1e1e1e;
-  color: #eaeaea;
-}
-
-a {
-  color: #6cb6ff;
-}
+@import "{{ site.theme }}";
